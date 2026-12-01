@@ -98,4 +98,4 @@ CI runs all three on every push and pull request. Tests use `httptest` to run ag
 
 ## License
 
-[MIT](LICENSE)
+[GNU AGPL-3.0](LICENSE)
